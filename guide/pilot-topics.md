@@ -40,8 +40,6 @@ Open source projects should be as self-governing as possible.
 ## Project lifecycle
 
 * How do we choose which projects to bring into the program (and which we do not)?
-* What makes a project "community-driven" in terms a proposer can check before applying (for example independent maintainers, the groups that use it, or the decision of a supporting Community Group)?
-* Is there a path for a tool that W3C groups already use, but that one person maintains today, to grow into the program (for example incubation in a Community Group's repository first)?
 * How are choices made to change the status of the project (e.g., to “advance it” in the program to a more mature state in its lifecycle, or to archive it)?
 * At this early stage in the development of an open source program we do not have a crisply-defined definition of project lifecycle. For comparision, see the [Linux Foundation open source project lifecycle](https://www.linuxfoundation.org/blog/blog/the-lifecycles-of-open-source-projects) and the [Apache Project Maturity MOdel](https://community.apache.org/apache-way/apache-project-maturity-model.html). We anticipate developing a lifecycle for projects at W3C but need more experience, and the relationship to a future governance model.
 
