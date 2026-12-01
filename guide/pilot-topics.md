@@ -58,7 +58,7 @@ Open source projects should be as self-governing as possible.
 
 * What resources can this program bring to W3C (new communities, new sources of funding, etc.)?
 * What level of staff commitment is necessary to grow the program?
-* What can the program offer a project that asks for no funding, only to be known by the W3C groups that could use it, and can it do so by default, without each maintainer having to ask (for example a listing of tools that groups use, or a mention in the spec tooling digest)? W3C's mail policy asks contributors not to announce across lists.
+* How will projects be socialized within the larger W3C community by default, without each maintainer having to announce their project from list to list?
 
 ## Branding and communications considerations
 
