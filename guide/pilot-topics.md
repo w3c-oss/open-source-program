@@ -43,6 +43,12 @@ Open source projects should be as self-governing as possible.
 
 * How will W3C handle vulnerability reports? W3C has mechanisms in place for reports related to its own IT systems, and to chartered groups and their specifications. Do those suffice or will more be needed?
   * Update: The W3C staff is working on a general-purpose security disclosure mechanism.
+  
+## Sponsorship and funding topics
+
+* If W3C develops relationships to funding organizations, are there ways to make it easier for program participants to connect with those potential funders?
+* What good practices should inform a W3C Sponsorship Program to make projects attractive to potential funders?
+* Are there specific kinds of activities (e.g., hackathons) that the W3C Membership might be interested in sponsoring?
 
 ## Regulatory considerations
 
