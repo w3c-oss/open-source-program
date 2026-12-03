@@ -22,6 +22,7 @@ Open source projects should be as self-governing as possible.
   * Who gets to decide who gets what privileges on the main code base or supporting infrastructure (if any)? How do these privileges get updated?
   * How does the project prioritize features/bug fixes?
   * What is the policy regarding AI-generated contributions?
+     * Note: W3C is working on an AI policy for the community. We should evaluate (and inform) that policy and then do our best to adopt it.
   * What versioning/release mechanisms are projects expected to use?
 * What type of governance will be appropriate for projects that involve or are used by multiple SDOs in the ecosystem (e.g., tools used by multiple organizations)?
 
@@ -30,6 +31,7 @@ Open source projects should be as self-governing as possible.
 * We anticipate that different projects will have different licensing needs or preferences. We expect to have some diversity of licensing. For CanIVC we plan to use Apache 2.0 and will learn from this choice. In the longer term we are likely to document some principles to help guide licensing decisions.
 * For the CanIVC project we are experimenting with gathering contributor agreements (CLA) for the purpose of making it easier for W3C to relicense the aggregate of contributions (if that proves necessary). We recognize that collecting CLAs creates friction for some contributors (e.g., because they may need to do more to consult with legal departments) and there is a small cost to managing those CLAs for W3C. Through the pilot we hope to gain a better understanding of tradeoffs. 
    * Another question: our expectation is that it will be public knowledge who signed the CLA for a given project. We welcome feedback on that choice.
+* Are there good practices for handling any license changes when existing projects enter the program?
 
 ## Project lifecycle
 
@@ -55,3 +57,4 @@ Open source projects should be as self-governing as possible.
 ## Branding and communications considerations
 
 * How will we talk about and distinguish three W3C programs: standardization, incubation, and open source?
+* How will projects be socialized within the larger W3C community, so that projects can simply and effectively reach the right audiences?
